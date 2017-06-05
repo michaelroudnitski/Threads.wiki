@@ -9,7 +9,7 @@ Coding stuffs
 
 
 
-## _ 0.0 Introduction _
+## 0.0 _Introduction_
  
 0.1 What Is Our Goal  
 0.3 Technical Terms  
