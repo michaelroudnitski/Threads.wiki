@@ -2,14 +2,6 @@
 
 This wiki contains additional information regarding the development of this eCommerce website. It consist of general overviews as well as documentation connected to the coding portion of this repository. 
 
-## Basics  
-Things such as what we are doing and so forth  
-## About us  
-Self explanatory  
-## Design  
-Looks and stuff
-## Program Outline  
-Coding stuffs  
 
 
 
