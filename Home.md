@@ -30,8 +30,7 @@ This wiki contains additional information regarding the development of this eCom
 
 3.1 Automated Process  
 3.2 Manual Process  
-3.3 Constraints  
-3.4 Format of Data  
+3.3 Format of Data  
 
 ## 4.0 _Program Outline_
 
