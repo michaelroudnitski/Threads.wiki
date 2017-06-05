@@ -12,8 +12,8 @@ Coding stuffs
 ## 0.0 _Introduction_
  
 0.1 What Is Our Goal  
-0.3 Technical Terms  
-0.4 Overview  
+0.2 Technical Terms  
+0.3 Overview  
 
 ## 1.0 _General Overview_ 
 
