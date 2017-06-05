@@ -9,13 +9,13 @@ Coding stuffs
 
 
 
-##_ 0.0 Introduction _
-
+## _ 0.0 Introduction _
+ 
 0.1 What Is Our Goal  
 0.3 Technical Terms  
 0.4 Overview  
 
-## _1.0 General Overview_ 
+## 1.0 _General Overview_ 
 
 1.1 Product Perspective  
 1.2 Tools Used   
