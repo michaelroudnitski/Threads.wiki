@@ -18,5 +18,5 @@ The user will be able to use...
 **Databases:**   
 SQlite 3 is used to organize product information (database -> webpage)
 
-**URL redirection:**  
+**URL Redirection:**  
 URL's redirecting to different pages depending on the input
