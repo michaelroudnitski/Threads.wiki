@@ -1,10 +1,11 @@
 ## 2.1 Design Features
-The user will be able to...
--Browse the user friendly home page
--Use filters to narrow specific categories
--Create an account and manage your profile
--Checkout with the selected product
--Search for specific products 
+The user will be able to...  
+
+1. Browse the user friendly home page
+2. Use filters to narrow specific categories
+3. Create an account and manage your profile
+4. Checkout with the selected product
+5. Search for specific products 
 
 ## 2.2 Application Architecture
 
