@@ -5,7 +5,7 @@
 
 
 ## 4.3 External/Internal Interface
-External: 
+### External: 
 The user will be able to use... 
 1. Account management 
 2. Search functionality
@@ -13,7 +13,7 @@ The user will be able to use...
 4. Check-out
 5. Browse using filters
 
-Internal:  
+### Internal:  
 
 **Databases**  
  
