@@ -15,8 +15,10 @@ The user will be able to use...
 
 Internal:  
 
-**Databases**
+**Databases**  
+ 
 SQlite 3 is used to organize product information (database -> webpage)
 
-**URL redirection** 
+**URL redirection**  
+
 URL's redirecting to different pages depending on the input
