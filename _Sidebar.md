@@ -24,4 +24,6 @@
 >[3.3 - Format of Data](https://github.com/michaelroudnitski/Threads/wiki/Processes#33-format-of-data)  
   
 [4.0 - Program Outline](https://github.com/michaelroudnitski/Threads/wiki/Program-Outline)  
-
+>[4.1 - Classes](https://github.com/michaelroudnitski/Threads/wiki/Program-Outline#41-classes)  
+>[4.2 - Variables](https://github.com/michaelroudnitski/Threads/wiki/Program-Outline#42-variables)  
+>[4.3 - External/Internal Interface](https://github.com/michaelroudnitski/Threads/wiki/Program-Outline#43-externalinternal-interface)  
