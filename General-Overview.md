@@ -1,4 +1,4 @@
-## 1.1 Product Perspective
+## 1.1 Overview
 The perspective of this project is to allow users to shop on a eCommerce where they are able to search, view, checkout and login depending on what they would like to do.  
 
 ## 1.2 Tools Used
