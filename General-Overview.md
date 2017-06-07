@@ -8,9 +8,7 @@ Django: Open-source web framework, written in Python
 
 Sqlite3: Database manager
 
-HTML: Building blocks of the web; it defines and describes content of a web 
-
-Pycharm: External IDE used in computer programming 
+HTML: Building blocks of the web; it defines and describes content of a web
 
 CSS: A style sheet language used for describing the presentation of a document
 
@@ -18,4 +16,4 @@ CSS: A style sheet language used for describing the presentation of a document
 
 
 ## 1.4 Assumptions
-Some assumptions is that the user is familiar with loading the website file, as well as starting the server with the command "manage.py runserver". 
+The user must be familiar with loading the website file, as well as starting the server with the command "manage.py runserver". 
