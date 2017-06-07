@@ -1,4 +1,4 @@
-[Home Page](https://github.com/michaelroudnitski/Threads/wiki)  
+## [Home Page](https://github.com/michaelroudnitski/Threads/wiki)  
   
 [0.0 - Introduction](https://github.com/michaelroudnitski/Threads/wiki/Introduction)
 >[0.1 - What Is Our Goal](https://github.com/michaelroudnitski/Threads/wiki/Introduction#01-what-is-our-goal)  
