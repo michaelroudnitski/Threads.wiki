@@ -8,6 +8,9 @@ The user will be able to...
 5. Search for specific products 
 
 ## 2.2 Application Architecture
+Client/Server: The server hosts the website while the client accesses the website through the server.  
+
+Data-Centric: The project’s data is managed centrally in the system and all pieces of the program can access it.
 
 
 ## 2.3 Standards
