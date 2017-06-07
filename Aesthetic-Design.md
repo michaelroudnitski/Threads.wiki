@@ -12,7 +12,6 @@ Client/Server: The server hosts the website while the client accesses the websit
 
 Data-Centric: The project’s data is managed centrally in the system and all pieces of the program can access it.
 
-
 ## 2.3 Standards
 Security: All user and admin accounts are manage by Django's encryption service.
 
