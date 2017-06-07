@@ -14,7 +14,9 @@ Data-Centric: The project’s data is managed centrally in the system and all pi
 
 
 ## 2.3 Standards
+Security: All user and admin accounts are manage by Django's encryption service.
 
+Usability: Easy to use interface, that allows navigating through the website to be simple.
 
 ## 2.4 Database Design
 
