@@ -6,13 +6,18 @@
 >[0.3 - Overview](https://github.com/michaelroudnitski/Threads/wiki/Introduction#03-overview)  
   
 [1.0 - General Overview](https://github.com/michaelroudnitski/Threads/wiki/General-Overview)  
-> [1.1 - Product Perspective](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#11-product-perspective)
-> [1.2 - Tools Used](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#12-tools-used)
-> [1.3 - Restrictions](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#13-restrictions)
-> [1.4 - Assumptions](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#14-assumptions)
+> [1.1 - Product Perspective](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#11-product-perspective)  
+> [1.2 - Tools Used](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#12-tools-used)  
+> [1.3 - Restrictions](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#13-restrictions)  
+> [1.4 - Assumptions](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#14-assumptions)  
   
 [2.0 - Aesthetic Design](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design)  
-  
+>2.1 - Design Features[](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#21-design-features)  
+>[2.2 - Application Architecture](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#22-application-architecture)  
+>[2.3 - Standards](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#23-standards)  
+>[2.4 - Database Design](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#24-database-design)  
+>[2.5 - Files](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#25-files)  
+    
 [3.0 - Processes](https://github.com/michaelroudnitski/Threads/wiki/Processes)  
 >[3.1 - User Process](https://github.com/michaelroudnitski/Threads/wiki/Processes#31-user-process)  
 >[3.2 - Admin Process](https://github.com/michaelroudnitski/Threads/wiki/Processes#32-admin-process)  
