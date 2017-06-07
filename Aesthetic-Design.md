@@ -17,5 +17,7 @@ The user will be able to...
 
 
 ## 2.5 Files
+CSV:  A simple file format used to store tabular data, such as a spreadsheet or database.
 
+XML: A flexible way to create information formats and electronically share structured data.
 
