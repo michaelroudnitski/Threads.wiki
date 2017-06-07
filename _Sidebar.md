@@ -7,7 +7,7 @@
 [2.0 - Aesthetic Design](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design)  
 
 [3.0 - Processes](https://github.com/michaelroudnitski/Threads/wiki/Processes)  
-[ - - 3.1 - 3.1 User Process](https://github.com/michaelroudnitski/Threads/wiki/Processes#31-user-process)
+[-     3.1 - User Process](https://github.com/michaelroudnitski/Threads/wiki/Processes#31-user-process)
 [4.0 - Program Outline](https://github.com/michaelroudnitski/Threads/wiki/Program-Outline)  
 
 
