@@ -3,9 +3,11 @@ The goal of our project is to construct a website that resembles a E-commerce we
 
 
 ## 0.2 Technical Terms
-_Administration:_ The people responsible for the maintenance and management of the website
+_Administration:_ The people responsible for the maintenance and management of the website.
 
-_User Interface:_ Everything designed into an information device with which a person may interact with
+_User Interface:_ Everything designed into an information device with which a person may interact with.
+
+_User:_ The person interacting with the web application that is not an administrator. 
 
 ## 0.3 Overview
 
