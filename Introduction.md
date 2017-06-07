@@ -9,6 +9,4 @@ _User Interface:_ Everything designed into an information device with which a pe
 
 _User:_ The person interacting with the web application that is not an administrator. 
 
-## 0.3 Overview
-
 
