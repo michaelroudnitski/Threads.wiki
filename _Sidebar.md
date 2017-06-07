@@ -12,7 +12,7 @@
 > [1.4 - Assumptions](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#14-assumptions)  
   
 [2.0 - Aesthetic Design](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design)  
->2.1 - Design Features[](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#21-design-features)  
+>[2.1 - Design Features](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#21-design-features)  
 >[2.2 - Application Architecture](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#22-application-architecture)  
 >[2.3 - Standards](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#23-standards)  
 >[2.4 - Database Design](https://github.com/michaelroudnitski/Threads/wiki/Aesthetic-Design#24-database-design)  
