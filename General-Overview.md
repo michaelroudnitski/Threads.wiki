@@ -13,7 +13,7 @@ HTML: Building blocks of the web; it defines and describes content of a web
 CSS: A style sheet language used for describing the presentation of a document
 
 ## 1.3 Restrictions
-
+To purchase an item you must sign up for an account with the website.
 
 ## 1.4 Assumptions
 The user must be familiar with loading the website file, as well as starting the server with the command "manage.py runserver". 
