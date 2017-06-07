@@ -12,6 +12,10 @@ HTML: Building blocks of the web; it defines and describes content of a web
 
 CSS: A style sheet language used for describing the presentation of a document
 
+Pycharm: An Integrated Development Environment (IDE) used in computer programming, specifically for the Python language
+
+Bootstrap: The first piece of code that runs when the server starts; it is responsible for loading the page details
+
 ## 1.3 Restrictions
 To purchase an item you must sign up for an account with the website.
 
