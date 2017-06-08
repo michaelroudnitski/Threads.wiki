@@ -18,7 +18,7 @@ Security: All user and admin accounts are manage by Django's encryption service.
 Usability: Easy to use interface, that allows navigating through the website to be simple.
 
 ## 2.4 Database Design
-
+The database design consist of the product name, product ID, sizes and the amount of stock. It is formatted through a table where the information is neatly organized.
 
 ## 2.5 Files
 CSV:  A simple file format used to store tabular data, such as a spreadsheet or database.
