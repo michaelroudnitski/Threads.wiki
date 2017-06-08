@@ -9,11 +9,10 @@ This wiki contains additional information regarding the development of this eCom
  
 0.1 What Is Our Goal  
 0.2 Technical Terms  
-0.3 Overview  
 
 ## 1.0 _General Overview_ 
 
-1.1 Product Perspective  
+1.1 Overview  
 1.2 Tools Used   
 1.3 Restrictions  
 1.4 Assumptions  
