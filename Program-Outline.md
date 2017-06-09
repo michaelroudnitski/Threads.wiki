@@ -1,5 +1,5 @@
 ## 4.1 Classes
-_**Sex**_ -  
+_**Sex**_ - Male or Female category
 
 ## 4.2 Variables
 
