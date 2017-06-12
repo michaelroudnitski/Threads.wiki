@@ -2,14 +2,15 @@
 The user will be able to...  
 
 1. Browse the user friendly home page
-2. Use filters to narrow specific categories
+2. Use filters to narrow down queries
 3. Create an account and manage your profile
-4. Checkout with the selected product
-5. Search for specific products 
+4. Add products to a cart with the specified
+5. Search for specific products
+6. Sort queries by alphabetical order and/or price
 
 ## 2.2 Application Architecture
 Client/Server: The server hosts the website while the client accesses the website through the server.  
-
+Models provide the basic structure for each table of data. i.e, the Product model provides a table for each product object and provides the column for the name, price etc...
 Data-Centric: The project’s data is managed centrally in the system and all pieces of the program can access it.
 
 ## 2.3 Standards
