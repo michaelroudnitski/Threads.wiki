@@ -3,8 +3,7 @@
 [**Home Page**](https://github.com/michaelroudnitski/Threads/wiki)
   
 [0.0 - _Introduction_](https://github.com/michaelroudnitski/Threads/wiki/Introduction)  
->[0.1 - What Is Our Goal](https://github.com/michaelroudnitski/Threads/wiki/Introduction#01-what-is-our-goal)  
->[0.2  - Technical Terms](https://github.com/michaelroudnitski/Threads/wiki/Introduction#02-technical-terms)  
+>[0.1 - What Is Our Goal](https://github.com/michaelroudnitski/Threads/wiki/Introduction#01-what-is-our-goal)
   
 [1.0 - _General Overview_](https://github.com/michaelroudnitski/Threads/wiki/General-Overview)
 > [1.1 - Overview](https://github.com/michaelroudnitski/Threads/wiki/General-Overview#11-overview)  
