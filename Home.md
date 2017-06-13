@@ -3,8 +3,6 @@
 This wiki contains additional information regarding the development of this eCommerce website. It consists of general overviews as well as documentation connected to the coding portion of this repository. 
 
 
-Hey boi
-
 ## 0.0 _Introduction_
  
 0.1 What Is Our Goal  
