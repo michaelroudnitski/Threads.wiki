@@ -1,5 +1,5 @@
 ## 1.1 Overview
-The goal of this project is to allow users to shop on an eCommerce website where they are able to search, view, add to cart and login.
+The goal of this project is to allow users to shop on an E-commerce website where they are able to search, view, add to cart and login.
 
 ## 1.2 Tools Used
 **_Python:_** Programming Language
